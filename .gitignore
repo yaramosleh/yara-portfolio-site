@@ -1,0 +1,38 @@
+# OS clutter
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Editor / IDE folders
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / package tooling (not needed by this static site)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output and caches
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# Environment files and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+
+# Logs
+*.log
